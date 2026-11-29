@@ -1,0 +1,6 @@
+model,longest_reliable_lead_weeks
+LightGBM,2
+Logistic,2
+Random Forest,1
+Rule: closest to threshold,0
+Small MLP,2

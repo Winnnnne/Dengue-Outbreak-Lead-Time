@@ -1,0 +1,16 @@
+precision_min,model,lead_consecutive,lead_farthest
+0.3,LightGBM,8,8
+0.3,Logistic,8,8
+0.3,Random Forest,7,7
+0.3,Rule: closest to threshold,8,8
+0.3,Small MLP,8,8
+0.35,LightGBM,2,2
+0.35,Logistic,2,8
+0.35,Random Forest,1,1
+0.35,Rule: closest to threshold,0,8
+0.35,Small MLP,2,6
+0.4,LightGBM,0,0
+0.4,Logistic,0,0
+0.4,Random Forest,0,0
+0.4,Rule: closest to threshold,0,0
+0.4,Small MLP,0,0

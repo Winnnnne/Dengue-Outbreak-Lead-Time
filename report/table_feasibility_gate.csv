@@ -1,0 +1,6 @@
+,0
+best_model,Small MLP
+ROC_AUC,0.9571624140198433
+PR_AUC,0.9626073232194823
+spread,0.04923116706089503
+verdict,GOOD: there is a clear signal and room to compare models
