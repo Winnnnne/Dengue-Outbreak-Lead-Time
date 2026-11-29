@@ -1,0 +1,7 @@
+{
+  "file": "data/processed/dengue.parquet",
+  "rows": 229600,
+  "columns": 8,
+  "feat_rows": 205600,
+  "md5": "99ebac66cc750c770a8428622f41d378"
+}
